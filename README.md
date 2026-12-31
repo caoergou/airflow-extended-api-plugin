@@ -140,6 +140,7 @@ curl -X POST --user "airflow:airflow"  http://127.0.0.1:8080/api/extended/clear 
 - This project was inspired by the following projects:
     - [andreax79/airflow-code-editor](https://github.com/andreax79/airflow-code-editor)
     - [airflow-plugins/airflow_api_plugin](https://github.com/airflow-plugins/airflow_api_plugin)
+- More projects and writing by the author: [itseric.dev](https://itseric.dev/en/)
 - Contact email: Eric Cao `itsericsmail@gmail.com`
 
 <p align="center">
